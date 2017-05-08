@@ -15,6 +15,11 @@
 deviceId : User device id against which the user details would be searched
 
 ### Response
+**User NOT Found**
+
+null
+
+**User Found**
 ```json
 {
   "userId": "samPaul",
