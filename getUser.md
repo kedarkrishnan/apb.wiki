@@ -14,11 +14,17 @@
 
 deviceId : User device id against which the user details would be searched
 
+**Sample**
+
+```
+https://apb.mybluemix.net/api/user/ABGS223457586GHJN
+```
+
 ### Response
 **User NOT Found**
-
+```
 null
-
+```
 **User Found**
 ```json
 {
