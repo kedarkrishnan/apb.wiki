@@ -6,3 +6,7 @@
 |:---|:---|:---|
 [Get user details](getUser) | GET | /api/user/<deviceId>
 [Register new user](createUser) | POST | /api/user
+
+
+> **Tip**
+> To See the formatted output of response from API install [Json Formatter](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en) on chrome.
