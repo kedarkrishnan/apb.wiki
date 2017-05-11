@@ -4,7 +4,7 @@
 
 |Api| Request type | Uri|
 |:---|:---|:---|
-[Get user details](getUser) | GET | /api/user/<deviceId>
+[Get user details](getUser) | GET | /api/user/< userId >
 [Register new user](createUser) | POST | /api/user
 
 
