@@ -1,6 +1,6 @@
 # Apb Rest Service Documentation
 
-**Base URL - https://apb.mybluemix.net/api**
+**Base URL - https://apb.mybluemix.net**
 
 |Api| Request type | Uri|
 |:---|:---|:---|
