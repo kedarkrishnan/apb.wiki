@@ -8,7 +8,7 @@
 
 **Request type** application/Json
 
-**Request Uri** /api/user/<userId>
+**Request Uri** /api/user/< userId >
 
 **Url Parameters**
 
