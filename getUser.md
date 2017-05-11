@@ -8,16 +8,16 @@
 
 **Request type** application/Json
 
-**Request Uri** /api/user/<deviceId>
+**Request Uri** /api/user/<userId>
 
 **Url Parameters**
 
-deviceId : User device id against which the user details would be searched
+userId : User id against which the user details would be searched
 
 **Sample**
 
 ```
-https://apb.mybluemix.net/api/user/ABGS223457586GHJN
+https://apb.mybluemix.net/api/user/samPaul
 ```
 
 ### Response
