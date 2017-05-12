@@ -15,7 +15,9 @@
 userId : User id of the user sending geolocation
 
 **Request Parameters**
+
 lat : Latitude of the user
+
 lng : Longitude of the user
 
 **Sample**
