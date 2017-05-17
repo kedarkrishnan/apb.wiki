@@ -20,7 +20,7 @@ lat : Latitude of the user
 
 lng : Longitude of the user
 
-role: User role. Valid values user and responder
+role: User role. Valid values user and responser
 
 **Sample**
 
