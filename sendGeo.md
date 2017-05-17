@@ -25,7 +25,7 @@ role: User role. Valid values user and responser
 **Sample**
 
 ```
-http://localhost:8080/api/geolocation/samPaul?lat=23.33&lng=74.34
+http://localhost:8080/api/geolocation/samPaul?lat=23.33&lng=74.34&role=user
 ```
 
 ### Response
