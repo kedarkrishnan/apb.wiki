@@ -8,7 +8,7 @@
 
 **Request type** application/Json
 
-**Request Uri** /api/geolocation/< userId >?lat=< latitude >&lng=< longitude >
+**Request Uri** /api/geolocation/< userId >?lat=< latitude >&lng=< longitude >&role=< role >
 
 **Url Parameters**
 
@@ -19,6 +19,8 @@ userId : User id of the user sending geolocation
 lat : Latitude of the user
 
 lng : Longitude of the user
+
+role: User role. Valid values user and responder
 
 **Sample**
 
